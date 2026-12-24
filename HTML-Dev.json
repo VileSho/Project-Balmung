@@ -1,0 +1,145 @@
+[
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 288,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "Return",
+    "name": "Trigger - Enter",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 290,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(d).k(i).k(v).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(d).k(i).k(v).k(Shift_L).k(period)",
+    "name": "Btn 3 - div",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 291,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(p).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(p).k(Shift_L).k(period)",
+    "name": "Btn 4 - p",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 292,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(a).k(space).k(h).k(r).k(e).k(f).k(equal).k(Shift_L).k(apostrophe).k(Shift_L).k(apostrophe).k(Shift_L).k(period)",
+    "name": "Btn 5 - a href",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 293,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(s).k(p).k(a).k(n).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(s).k(p).k(a).k(n).k(Shift_L).k(period)",
+    "name": "Btn 6 - span",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 294,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(h).k(1).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(h).k(1).k(Shift_L).k(period)",
+    "name": "Btn 7 - h1",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 295,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(h).k(2).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(h).k(2).k(Shift_L).k(period)",
+    "name": "Btn 8 - h2",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 296,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(u).k(l).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(u).k(l).k(Shift_L).k(period)",
+    "name": "Btn 9 - ul",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 297,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(l).k(i).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(l).k(i).k(Shift_L).k(period)",
+    "name": "Btn 10 - li",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 298,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(i).k(m).k(g).k(space).k(s).k(r).k(c).k(equal).k(Shift_L).k(apostrophe).k(Shift_L).k(apostrophe).k(space).k(a).k(l).k(t).k(equal).k(Shift_L).k(apostrophe).k(Shift_L).k(apostrophe).k(Shift_L).k(period)",
+    "name": "Btn 11 - img",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 299,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(Shift_L).k(1).k(minus).k(minus).k(space).k(space).k(minus).k(minus).k(Shift_L).k(period)",
+    "name": "Btn 12 - HTML comment",
+    "mapping_type": "key_macro"
+  }
+]

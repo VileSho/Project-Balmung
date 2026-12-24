@@ -1,0 +1,145 @@
+[
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 288,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "Return",
+    "name": "Trigger - Enter",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 290,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(l).k(s).k(space).k(minus).k(l).k(a).k(Return)",
+    "name": "Btn 3 - ls -la",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 291,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(c).k(d).k(space).k(period).k(period).k(Return)",
+    "name": "Btn 4 - cd ..",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 292,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(p).k(y).k(t).k(h).k(o).k(n).k(3).k(space)",
+    "name": "Btn 5 - python3 ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 293,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(s).k(u).k(d).k(o).k(space)",
+    "name": "Btn 6 - sudo ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 294,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(g).k(r).k(e).k(p).k(space).k(minus).k(r).k(n).k(space)",
+    "name": "Btn 7 - grep -rn ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 295,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(f).k(i).k(n).k(d).k(space).k(period).k(space).k(minus).k(n).k(a).k(m).k(e).k(space)",
+    "name": "Btn 8 - find . -name ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 296,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(c).k(a).k(t).k(space)",
+    "name": "Btn 9 - cat ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 297,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(c).k(h).k(m).k(o).k(d).k(space).k(Shift_L).k(equal).k(x).k(space)",
+    "name": "Btn 10 - chmod +x ",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 298,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(c).k(l).k(e).k(a).k(r).k(Return)",
+    "name": "Btn 11 - clear",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 299,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "modify(Control_L, k(c))",
+    "name": "Btn 12 - Ctrl+C",
+    "mapping_type": "key_macro"
+  }
+]

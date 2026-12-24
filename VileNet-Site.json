@@ -1,0 +1,145 @@
+[
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 288,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "Return",
+    "name": "Trigger - Enter",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 290,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(v).k(i).k(l).k(e).k(n).k(e).k(t).k(minus).k(c).k(l).k(i).k(p).k(period).k(s).k(h).k(space).k(t).k(h).k(m).k(Return)",
+    "name": "Btn 3 - Load THM Card to Clipboard",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 291,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(v).k(i).k(l).k(e).k(n).k(e).k(t).k(minus).k(c).k(l).k(i).k(p).k(period).k(s).k(h).k(space).k(c).k(e).k(r).k(t).k(Return)",
+    "name": "Btn 4 - Load Cert Entry to Clipboard",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 292,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(v).k(i).k(l).k(e).k(n).k(e).k(t).k(minus).k(c).k(l).k(i).k(p).k(period).k(s).k(h).k(space).k(p).k(r).k(o).k(j).k(e).k(c).k(t).k(Return)",
+    "name": "Btn 5 - Load Project Card to Clipboard",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 293,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(v).k(i).k(l).k(e).k(n).k(e).k(t).k(minus).k(c).k(l).k(i).k(p).k(period).k(s).k(h).k(space).k(t).k(i).k(m).k(e).k(l).k(i).k(n).k(e).k(Return)",
+    "name": "Btn 6 - Load Timeline Item to Clipboard",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 294,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(s).k(p).k(a).k(n).k(space).k(c).k(l).k(a).k(s).k(s).k(equal).k(Shift_L).k(apostrophe).k(t).k(a).k(g).k(Shift_L).k(apostrophe).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(s).k(p).k(a).k(n).k(Shift_L).k(period)",
+    "name": "Btn 7 - span.tag",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 295,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(l).k(i).k(Shift_L).k(period).k(Shift_L).k(comma).k(s).k(t).k(r).k(o).k(n).k(g).k(Shift_L).k(period).k(Shift_L).k(semicolon).k(Shift_L).k(comma).k(slash).k(s).k(t).k(r).k(o).k(n).k(g).k(Shift_L).k(period).k(space).k(Shift_L).k(comma).k(slash).k(l).k(i).k(Shift_L).k(period)",
+    "name": "Btn 8 - li strong",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 296,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(s).k(p).k(a).k(n).k(space).k(c).k(l).k(a).k(s).k(s).k(equal).k(Shift_L).k(apostrophe).k(c).k(m).k(d).k(Shift_L).k(apostrophe).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(s).k(p).k(a).k(n).k(Shift_L).k(period)",
+    "name": "Btn 9 - span.cmd",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 297,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(c).k(o).k(d).k(e).k(Shift_L).k(period).k(Shift_L).k(comma).k(slash).k(c).k(o).k(d).k(e).k(Shift_L).k(period)",
+    "name": "Btn 10 - code",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 298,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(g).k(i).k(t).k(space).k(a).k(d).k(d).k(space).k(period).k(space).k(Shift_L).k(7).k(Shift_L).k(7).k(space).k(g).k(i).k(t).k(space).k(c).k(o).k(m).k(m).k(i).k(t).k(space).k(minus).k(m).k(space).k(Shift_L).k(apostrophe).k(u).k(p).k(d).k(a).k(t).k(e).k(space).k(s).k(i).k(t).k(e).k(Shift_L).k(apostrophe).k(space).k(Shift_L).k(7).k(Shift_L).k(7).k(space).k(g).k(i).k(t).k(space).k(p).k(u).k(s).k(h).k(Return)",
+    "name": "Btn 11 - Git Add Commit Push",
+    "mapping_type": "key_macro"
+  },
+  {
+    "input_combination": [
+      {
+        "type": 1,
+        "code": 299,
+        "origin_hash": ""
+      }
+    ],
+    "target_uinput": "keyboard",
+    "output_symbol": "k(Shift_L).k(comma).k(Shift_L).k(1).k(minus).k(minus).k(space).k(space).k(minus).k(minus).k(Shift_L).k(period)",
+    "name": "Btn 12 - HTML Comment",
+    "mapping_type": "key_macro"
+  }
+]
